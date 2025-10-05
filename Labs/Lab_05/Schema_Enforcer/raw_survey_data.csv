@@ -1,0 +1,6 @@
+student.id,major,GPA,is_cs_major,credits_taken
+1,Math,3.3,No,18.0
+2,Biology,3,No,22
+3,Economics,3.7,No,17.0
+4,Psychology,3,No,16.0
+5,Computer Science,3,No,25
