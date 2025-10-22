@@ -1,0 +1,361 @@
+index,card_id,card_name_y,card_number_y,set_id_y,set_name,card_market_value,binder_name,page_number,slot_number
+211,base4-1,Alakazam,1,base4,Base Set 2,36.39,2,1,1
+212,base4-2,Blastoise,2,base4,Base Set 2,102.11,2,1,2
+213,base4-3,Chansey,3,base4,Base Set 2,14.35,2,1,3
+214,base4-4,Charizard,4,base4,Base Set 2,297.08,2,1,4
+215,base4-5,Clefable,5,base4,Base Set 2,14.19,2,1,5
+216,base4-6,Clefairy,6,base4,Base Set 2,10.74,2,1,6
+217,base4-7,Gyarados,7,base4,Base Set 2,26.74,2,1,7
+218,base4-8,Hitmonchan,8,base4,Base Set 2,21.05,2,1,8
+219,base4-9,Magneton,9,base4,Base Set 2,12.07,2,1,9
+221,base4-10,Mewtwo,10,base4,Base Set 2,39.96,2,2,1
+222,base4-11,Nidoking,11,base4,Base Set 2,23.83,2,2,2
+223,base4-12,Nidoqueen,12,base4,Base Set 2,22.99,2,2,3
+224,base4-13,Ninetales,13,base4,Base Set 2,21.08,2,2,4
+225,base4-14,Pidgeot,14,base4,Base Set 2,27.11,2,2,5
+226,base4-15,Poliwrath,15,base4,Base Set 2,13.64,2,2,6
+227,base4-16,Raichu,16,base4,Base Set 2,33.01,2,2,7
+228,base4-17,Scyther,17,base4,Base Set 2,24.35,2,2,8
+229,base4-18,Venusaur,18,base4,Base Set 2,73.03,2,2,9
+231,base4-19,Wigglytuff,19,base4,Base Set 2,11.14,2,3,1
+232,base4-20,Zapdos,20,base4,Base Set 2,24.0,2,3,2
+233,base4-21,Beedrill,21,base4,Base Set 2,1.91,2,3,3
+234,base4-22,Dragonair,22,base4,Base Set 2,8.58,2,3,4
+235,base4-23,Dugtrio,23,base4,Base Set 2,3.23,2,3,5
+236,base4-24,Electabuzz,24,base4,Base Set 2,3.22,2,3,6
+237,base4-25,Electrode,25,base4,Base Set 2,3.89,2,3,7
+238,base4-26,Kangaskhan,26,base4,Base Set 2,3.11,2,3,8
+239,base4-27,Mr. Mime,27,base4,Base Set 2,6.04,2,3,9
+241,base4-28,Pidgeotto,28,base4,Base Set 2,4.08,2,4,1
+242,base4-29,Pinsir,29,base4,Base Set 2,3.3,2,4,2
+243,base4-30,Snorlax,30,base4,Base Set 2,9.51,2,4,3
+244,base4-31,Venomoth,31,base4,Base Set 2,3.29,2,4,4
+245,base4-32,Victreebel,32,base4,Base Set 2,2.82,2,4,5
+246,base4-33,Arcanine,33,base4,Base Set 2,2.09,2,4,6
+247,base4-34,Butterfree,34,base4,Base Set 2,1.7,2,4,7
+248,base4-35,Charmeleon,35,base4,Base Set 2,1.7,2,4,8
+249,base4-36,Dewgong,36,base4,Base Set 2,1.25,2,4,9
+251,base4-37,Dodrio,37,base4,Base Set 2,1.73,2,5,1
+252,base4-38,Dratini,38,base4,Base Set 2,1.18,2,5,2
+253,base4-39,Exeggutor,39,base4,Base Set 2,1.18,2,5,3
+254,base4-40,Farfetch'd,40,base4,Base Set 2,0.52,2,5,4
+255,base4-41,Fearow,41,base4,Base Set 2,1.23,2,5,5
+256,base4-42,Growlithe,42,base4,Base Set 2,1.25,2,5,6
+257,base4-43,Haunter,43,base4,Base Set 2,0.85,2,5,7
+258,base4-44,Ivysaur,44,base4,Base Set 2,3.63,2,5,8
+259,base4-45,Jynx,45,base4,Base Set 2,0.65,2,5,9
+261,base4-46,Kadabra,46,base4,Base Set 2,1.26,2,6,1
+262,base4-47,Kakuna,47,base4,Base Set 2,0.68,2,6,2
+263,base4-48,Lickitung,48,base4,Base Set 2,1.27,2,6,3
+264,base4-49,Machoke,49,base4,Base Set 2,0.59,2,6,4
+265,base4-50,Magikarp,50,base4,Base Set 2,0.91,2,6,5
+266,base4-51,Magmar,51,base4,Base Set 2,1.08,2,6,6
+267,base4-52,Marowak,52,base4,Base Set 2,1.85,2,6,7
+268,base4-53,Nidorina,53,base4,Base Set 2,0.68,2,6,8
+269,base4-54,Nidorino,54,base4,Base Set 2,1.6,2,6,9
+271,base4-55,Parasect,55,base4,Base Set 2,1.03,2,7,1
+272,base4-56,Persian,56,base4,Base Set 2,1.64,2,7,2
+273,base4-57,Poliwhirl,57,base4,Base Set 2,0.9,2,7,3
+274,base4-58,Raticate,58,base4,Base Set 2,0.98,2,7,4
+275,base4-59,Rhydon,59,base4,Base Set 2,1.9,2,7,5
+276,base4-60,Seaking,60,base4,Base Set 2,0.57,2,7,6
+277,base4-61,Seel,61,base4,Base Set 2,0.61,2,7,7
+278,base4-62,Tauros,62,base4,Base Set 2,2.99,2,7,8
+279,base4-63,Wartortle,63,base4,Base Set 2,1.68,2,7,9
+281,base4-64,Weepinbell,64,base4,Base Set 2,1.09,2,8,1
+282,base4-65,Abra,65,base4,Base Set 2,0.43,2,8,2
+283,base4-66,Bellsprout,66,base4,Base Set 2,0.46,2,8,3
+284,base4-67,Bulbasaur,67,base4,Base Set 2,2.29,2,8,4
+285,base4-68,Caterpie,68,base4,Base Set 2,0.42,2,8,5
+286,base4-69,Charmander,69,base4,Base Set 2,1.12,2,8,6
+287,base4-70,Cubone,70,base4,Base Set 2,0.87,2,8,7
+288,base4-71,Diglett,71,base4,Base Set 2,0.41,2,8,8
+289,base4-72,Doduo,72,base4,Base Set 2,0.4,2,8,9
+291,base4-73,Drowzee,73,base4,Base Set 2,0.48,2,9,1
+292,base4-74,Exeggcute,74,base4,Base Set 2,0.51,2,9,2
+293,base4-75,Gastly,75,base4,Base Set 2,0.47,2,9,3
+294,base4-76,Goldeen,76,base4,Base Set 2,0.37,2,9,4
+295,base4-77,Jigglypuff,77,base4,Base Set 2,0.71,2,9,5
+296,base4-78,Machop,78,base4,Base Set 2,0.43,2,9,6
+297,base4-79,Magnemite,79,base4,Base Set 2,0.43,2,9,7
+298,base4-80,Meowth,80,base4,Base Set 2,0.56,2,9,8
+299,base4-81,Metapod,81,base4,Base Set 2,0.44,2,9,9
+2101,base4-82,Nidoran ♀,82,base4,Base Set 2,0.49,2,10,1
+2102,base4-83,Nidoran ♂,83,base4,Base Set 2,0.56,2,10,2
+2103,base4-84,Onix,84,base4,Base Set 2,0.87,2,10,3
+2104,base4-85,Paras,85,base4,Base Set 2,0.39,2,10,4
+2105,base4-86,Pidgey,86,base4,Base Set 2,0.56,2,10,5
+2106,base4-87,Pikachu,87,base4,Base Set 2,2.32,2,10,6
+2107,base4-88,Poliwag,88,base4,Base Set 2,0.36,2,10,7
+2108,base4-89,Rattata,89,base4,Base Set 2,0.49,2,10,8
+2109,base4-90,Rhyhorn,90,base4,Base Set 2,0.44,2,10,9
+2111,base4-91,Sandshrew,91,base4,Base Set 2,0.36,2,11,1
+2112,base4-92,Spearow,92,base4,Base Set 2,0.49,2,11,2
+2113,base4-93,Squirtle,93,base4,Base Set 2,1.03,2,11,3
+2114,base4-94,Starmie,94,base4,Base Set 2,0.5,2,11,4
+2115,base4-95,Staryu,95,base4,Base Set 2,0.29,2,11,5
+2116,base4-96,Tangela,96,base4,Base Set 2,0.37,2,11,6
+2117,base4-97,Venonat,97,base4,Base Set 2,0.56,2,11,7
+2118,base4-98,Voltorb,98,base4,Base Set 2,0.53,2,11,8
+2119,base4-99,Vulpix,99,base4,Base Set 2,0.81,2,11,9
+2121,base4-100,Weedle,100,base4,Base Set 2,0.38,2,12,1
+2122,base4-101,Computer Search,101,base4,Base Set 2,2.72,2,12,2
+2123,base4-102,Imposter Professor Oak,102,base4,Base Set 2,2.11,2,12,3
+2124,base4-103,Item Finder,103,base4,Base Set 2,7.48,2,12,4
+2125,base4-104,Lass,104,base4,Base Set 2,2.78,2,12,5
+2126,base4-105,Pokémon Breeder,105,base4,Base Set 2,4.5,2,12,6
+2127,base4-106,Pokémon Trader,106,base4,Base Set 2,3.2,2,12,7
+2128,base4-107,Scoop Up,107,base4,Base Set 2,4.1,2,12,8
+2129,base4-108,Super Energy Removal,108,base4,Base Set 2,2.56,2,12,9
+2131,base4-109,Defender,109,base4,Base Set 2,0.32,2,13,1
+2132,base4-110,Energy Retrieval,110,base4,Base Set 2,0.34,2,13,2
+2133,base4-111,Full Heal,111,base4,Base Set 2,0.37,2,13,3
+2134,base4-112,Maintenance,112,base4,Base Set 2,0.74,2,13,4
+2135,base4-113,PlusPower,113,base4,Base Set 2,0.36,2,13,5
+2136,base4-114,Pokémon Center,114,base4,Base Set 2,0.89,2,13,6
+2137,base4-115,Pokédex,115,base4,Base Set 2,0.46,2,13,7
+2138,base4-116,Professor Oak,116,base4,Base Set 2,1.27,2,13,8
+2139,base4-117,Super Potion,117,base4,Base Set 2,0.32,2,13,9
+2141,base4-118,Bill,118,base4,Base Set 2,0.33,2,14,1
+2142,base4-119,Energy Removal,119,base4,Base Set 2,0.3,2,14,2
+2143,base4-120,Gust of Wind,120,base4,Base Set 2,0.36,2,14,3
+2144,base4-121,Poké Ball,121,base4,Base Set 2,0.28,2,14,4
+2145,base4-122,Potion,122,base4,Base Set 2,0.2,2,14,5
+2146,base4-123,Switch,123,base4,Base Set 2,0.32,2,14,6
+2147,base4-124,Double Colorless Energy,124,base4,Base Set 2,2.29,2,14,7
+2148,base4-125,Fighting Energy,125,base4,Base Set 2,0.3,2,14,8
+2149,base4-126,Fire Energy,126,base4,Base Set 2,0.75,2,14,9
+2151,base4-127,Grass Energy,127,base4,Base Set 2,0.29,2,15,1
+2152,base4-128,Lightning Energy,128,base4,Base Set 2,0.37,2,15,2
+2153,base4-129,Psychic Energy,129,base4,Base Set 2,0.3,2,15,3
+2154,base4-130,Water Energy,130,base4,Base Set 2,0.23,2,15,4
+2155,base4-4,Charizard,4,base4,Base Set 2,297.08,2,15,5
+2156,base4-2,Blastoise,2,base4,Base Set 2,102.11,2,15,6
+2157,base4-18,Venusaur,18,base4,Base Set 2,73.03,2,15,7
+2158,base4-10,Mewtwo,10,base4,Base Set 2,39.96,2,15,8
+2159,base4-20,Zapdos,20,base4,Base Set 2,24.0,2,15,9
+2161,base4-16,Raichu,16,base4,Base Set 2,33.01,2,16,1
+2162,base4-17,Scyther,17,base4,Base Set 2,24.35,2,16,2
+2163,base4-19,Wigglytuff,19,base4,Base Set 2,11.14,2,16,3
+2164,base4-14,Pidgeot,14,base4,Base Set 2,27.11,2,16,4
+2165,base4-12,Nidoqueen,12,base4,Base Set 2,22.99,2,16,5
+2166,base4-11,Nidoking,11,base4,Base Set 2,23.83,2,16,6
+2167,base4-1,Alakazam,1,base4,Base Set 2,36.39,2,16,7
+2168,base4-7,Gyarados,7,base4,Base Set 2,26.74,2,16,8
+2169,base4-3,Chansey,3,base4,Base Set 2,14.35,2,16,9
+2171,base4-5,Clefable,5,base4,Base Set 2,14.19,2,17,1
+2172,base4-87,Pikachu,87,base4,Base Set 2,2.32,2,17,2
+2173,base4-67,Bulbasaur,67,base4,Base Set 2,2.29,2,17,3
+2174,base4-69,Charmander,69,base4,Base Set 2,1.12,2,17,4
+2175,base4-93,Squirtle,93,base4,Base Set 2,1.03,2,17,5
+2176,base4-86,Pidgey,86,base4,Base Set 2,0.56,2,17,6
+2177,base4-89,Rattata,89,base4,Base Set 2,0.49,2,17,7
+2178,base4-6,Clefairy,6,base4,Base Set 2,10.74,2,17,8
+2179,base4-50,Magikarp,50,base4,Base Set 2,0.91,2,17,9
+2181,base4-65,Abra,65,base4,Base Set 2,0.43,2,18,1
+2182,base4-78,Machop,78,base4,Base Set 2,0.43,2,18,2
+2183,base4-79,Magnemite,79,base4,Base Set 2,0.43,2,18,3
+2184,base4-75,Gastly,75,base4,Base Set 2,0.47,2,18,4
+2185,base4-99,Vulpix,99,base4,Base Set 2,0.81,2,18,5
+2186,base4-60,Seaking,60,base4,Base Set 2,0.57,2,18,6
+2187,base4-100,Weedle,100,base4,Base Set 2,0.38,2,18,7
+2188,base4-68,Caterpie,68,base4,Base Set 2,0.42,2,18,8
+2189,base4-88,Poliwag,88,base4,Base Set 2,0.36,2,18,9
+2191,base4-57,Poliwhirl,57,base4,Base Set 2,0.9,2,19,1
+2192,base4-44,Ivysaur,44,base4,Base Set 2,3.63,2,19,2
+2193,base4-63,Wartortle,63,base4,Base Set 2,1.68,2,19,3
+2194,base4-35,Charmeleon,35,base4,Base Set 2,1.7,2,19,4
+2195,base4-46,Kadabra,46,base4,Base Set 2,1.26,2,19,5
+2196,base4-49,Machoke,49,base4,Base Set 2,0.59,2,19,6
+2197,base4-47,Kakuna,47,base4,Base Set 2,0.68,2,19,7
+2198,base4-81,Metapod,81,base4,Base Set 2,0.44,2,19,8
+2199,base4-22,Dragonair,22,base4,Base Set 2,8.58,2,19,9
+2201,base4-38,Dratini,38,base4,Base Set 2,1.18,2,20,1
+2202,base4-42,Growlithe,42,base4,Base Set 2,1.25,2,20,2
+2203,base4-33,Arcanine,33,base4,Base Set 2,2.09,2,20,3
+2204,base4-25,Electrode,25,base4,Base Set 2,3.89,2,20,4
+2205,base4-24,Electabuzz,24,base4,Base Set 2,3.22,2,20,5
+2206,base4-124,Double Colorless Energy,124,base4,Base Set 2,2.29,2,20,6
+2207,base4-116,Professor Oak,116,base4,Base Set 2,1.27,2,20,7
+2208,base4-118,Bill,118,base4,Base Set 2,0.33,2,20,8
+2209,base4-119,Energy Removal,119,base4,Base Set 2,0.3,2,20,9
+111,base1-1,Alakazam,1,base1,Base,54.13,1,1,1
+112,base1-2,Blastoise,2,base1,Base,159.26,1,1,2
+113,base1-3,Chansey,3,base1,Base,28.48,1,1,3
+114,base1-4,Charizard,4,base1,Base,458.29,1,1,4
+115,base1-5,Clefairy,5,base1,Base,26.05,1,1,5
+116,base1-6,Gyarados,6,base1,Base,34.98,1,1,6
+117,base1-7,Hitmonchan,7,base1,Base,18.55,1,1,7
+118,base1-8,Machamp,8,base1,Base,0.0,1,1,8
+119,base1-9,Magneton,9,base1,Base,20.24,1,1,9
+121,base1-10,Mewtwo,10,base1,Base,38.91,1,2,1
+122,base1-11,Nidoking,11,base1,Base,28.8,1,2,2
+123,base1-12,Ninetales,12,base1,Base,22.93,1,2,3
+124,base1-13,Poliwrath,13,base1,Base,20.44,1,2,4
+125,base1-14,Raichu,14,base1,Base,43.69,1,2,5
+126,base1-15,Venusaur,15,base1,Base,119.17,1,2,6
+127,base1-16,Zapdos,16,base1,Base,36.66,1,2,7
+128,base1-17,Beedrill,17,base1,Base,3.97,1,2,8
+129,base1-18,Dragonair,18,base1,Base,13.13,1,2,9
+131,base1-19,Dugtrio,19,base1,Base,6.74,1,3,1
+132,base1-20,Electabuzz,20,base1,Base,7.43,1,3,2
+133,base1-21,Electrode,21,base1,Base,6.86,1,3,3
+134,base1-22,Pidgeotto,22,base1,Base,9.42,1,3,4
+135,base1-23,Arcanine,23,base1,Base,3.0,1,3,5
+136,base1-24,Charmeleon,24,base1,Base,1.81,1,3,6
+137,base1-25,Dewgong,25,base1,Base,2.22,1,3,7
+138,base1-26,Dratini,26,base1,Base,1.66,1,3,8
+139,base1-27,Farfetch'd,27,base1,Base,0.93,1,3,9
+141,base1-28,Growlithe,28,base1,Base,0.81,1,4,1
+142,base1-29,Haunter,29,base1,Base,1.36,1,4,2
+143,base1-30,Ivysaur,30,base1,Base,2.19,1,4,3
+144,base1-31,Jynx,31,base1,Base,0.65,1,4,4
+145,base1-32,Kadabra,32,base1,Base,1.29,1,4,5
+146,base1-33,Kakuna,33,base1,Base,1.0,1,4,6
+147,base1-34,Machoke,34,base1,Base,0.65,1,4,7
+148,base1-35,Magikarp,35,base1,Base,1.95,1,4,8
+149,base1-36,Magmar,36,base1,Base,2.65,1,4,9
+151,base1-37,Nidorino,37,base1,Base,1.78,1,5,1
+152,base1-38,Poliwhirl,38,base1,Base,1.29,1,5,2
+153,base1-39,Porygon,39,base1,Base,2.15,1,5,3
+154,base1-40,Raticate,40,base1,Base,2.06,1,5,4
+155,base1-41,Seel,41,base1,Base,1.07,1,5,5
+156,base1-42,Wartortle,42,base1,Base,2.47,1,5,6
+157,base1-43,Abra,43,base1,Base,0.58,1,5,7
+158,base1-44,Bulbasaur,44,base1,Base,1.68,1,5,8
+159,base1-45,Caterpie,45,base1,Base,0.82,1,5,9
+161,base1-46,Charmander,46,base1,Base,1.67,1,6,1
+162,base1-47,Diglett,47,base1,Base,0.42,1,6,2
+163,base1-48,Doduo,48,base1,Base,0.92,1,6,3
+164,base1-49,Drowzee,49,base1,Base,0.42,1,6,4
+165,base1-50,Gastly,50,base1,Base,0.56,1,6,5
+166,base1-51,Koffing,51,base1,Base,0.42,1,6,6
+167,base1-52,Machop,52,base1,Base,0.33,1,6,7
+168,base1-53,Magnemite,53,base1,Base,0.5,1,6,8
+169,base1-54,Metapod,54,base1,Base,0.71,1,6,9
+171,base1-55,Nidoran ♂,55,base1,Base,0.68,1,7,1
+172,base1-56,Onix,56,base1,Base,0.47,1,7,2
+173,base1-57,Pidgey,57,base1,Base,0.67,1,7,3
+174,base1-58,Pikachu,58,base1,Base,3.19,1,7,4
+175,base1-59,Poliwag,59,base1,Base,0.41,1,7,5
+176,base1-60,Ponyta,60,base1,Base,0.43,1,7,6
+177,base1-61,Rattata,61,base1,Base,0.44,1,7,7
+178,base1-62,Sandshrew,62,base1,Base,0.54,1,7,8
+179,base1-63,Squirtle,63,base1,Base,2.8,1,7,9
+181,base1-64,Starmie,64,base1,Base,0.45,1,8,1
+182,base1-65,Staryu,65,base1,Base,0.36,1,8,2
+183,base1-66,Tangela,66,base1,Base,0.48,1,8,3
+184,base1-67,Voltorb,67,base1,Base,1.31,1,8,4
+185,base1-68,Vulpix,68,base1,Base,0.53,1,8,5
+186,base1-69,Weedle,69,base1,Base,0.39,1,8,6
+187,base1-70,Clefairy Doll,70,base1,Base,5.34,1,8,7
+188,base1-71,Computer Search,71,base1,Base,3.07,1,8,8
+189,base1-72,Devolution Spray,72,base1,Base,4.6,1,8,9
+191,base1-73,Impostor Professor Oak,73,base1,Base,5.49,1,9,1
+192,base1-74,Item Finder,74,base1,Base,8.57,1,9,2
+193,base1-75,Lass,75,base1,Base,2.37,1,9,3
+194,base1-76,Pokémon Breeder,76,base1,Base,6.85,1,9,4
+195,base1-77,Pokémon Trader,77,base1,Base,4.48,1,9,5
+196,base1-78,Scoop Up,78,base1,Base,7.11,1,9,6
+197,base1-79,Super Energy Removal,79,base1,Base,3.34,1,9,7
+198,base1-80,Defender,80,base1,Base,1.28,1,9,8
+199,base1-81,Energy Retrieval,81,base1,Base,0.61,1,9,9
+1101,base1-82,Full Heal,82,base1,Base,1.37,1,10,1
+1102,base1-83,Maintenance,83,base1,Base,2.11,1,10,2
+1103,base1-84,PlusPower,84,base1,Base,0.57,1,10,3
+1104,base1-85,Pokémon Center,85,base1,Base,1.6,1,10,4
+1105,base1-86,Pokémon Flute,86,base1,Base,2.41,1,10,5
+1106,base1-87,Pokédex,87,base1,Base,0.44,1,10,6
+1107,base1-88,Professor Oak,88,base1,Base,1.08,1,10,7
+1108,base1-89,Revive,89,base1,Base,2.17,1,10,8
+1109,base1-90,Super Potion,90,base1,Base,0.29,1,10,9
+1111,base1-91,Bill,91,base1,Base,0.33,1,11,1
+1112,base1-92,Energy Removal,92,base1,Base,0.37,1,11,2
+1113,base1-93,Gust of Wind,93,base1,Base,0.23,1,11,3
+1114,base1-94,Potion,94,base1,Base,0.2,1,11,4
+1115,base1-95,Switch,95,base1,Base,0.3,1,11,5
+1116,base1-96,Double Colorless Energy,96,base1,Base,5.78,1,11,6
+1117,base1-97,Fighting Energy,97,base1,Base,0.31,1,11,7
+1118,base1-98,Fire Energy,98,base1,Base,0.32,1,11,8
+1119,base1-99,Grass Energy,99,base1,Base,0.28,1,11,9
+1121,base1-100,Lightning Energy,100,base1,Base,0.3,1,12,1
+1122,base1-101,Psychic Energy,101,base1,Base,0.35,1,12,2
+1123,base1-102,Water Energy,102,base1,Base,0.32,1,12,3
+1124,base1-4,Charizard,4,base1,Base,458.29,1,12,4
+1125,base1-2,Blastoise,2,base1,Base,159.26,1,12,5
+1126,base1-15,Venusaur,15,base1,Base,119.17,1,12,6
+1127,base1-10,Mewtwo,10,base1,Base,38.91,1,12,7
+1128,base1-16,Zapdos,16,base1,Base,36.66,1,12,8
+1129,base1-14,Raichu,14,base1,Base,43.69,1,12,9
+1131,base1-1,Alakazam,1,base1,Base,54.13,1,13,1
+1132,base1-3,Chansey,3,base1,Base,28.48,1,13,2
+1133,base1-12,Ninetales,12,base1,Base,22.93,1,13,3
+1134,base1-8,Machamp,8,base1,Base,0.0,1,13,4
+1135,base1-4,Charizard,4,base1,Base,458.29,1,13,5
+1136,base1-10,Mewtwo,10,base1,Base,38.91,1,13,6
+1137,base1-58,Pikachu,58,base1,Base,3.19,1,13,7
+1138,base1-44,Bulbasaur,44,base1,Base,1.68,1,13,8
+1139,base1-46,Charmander,46,base1,Base,1.67,1,13,9
+1141,base1-63,Squirtle,63,base1,Base,2.8,1,14,1
+1142,base1-57,Pidgey,57,base1,Base,0.67,1,14,2
+1143,base1-61,Rattata,61,base1,Base,0.44,1,14,3
+1144,base1-5,Clefairy,5,base1,Base,26.05,1,14,4
+1145,base1-31,Jynx,31,base1,Base,0.65,1,14,5
+1146,base1-35,Magikarp,35,base1,Base,1.95,1,14,6
+1147,base1-43,Abra,43,base1,Base,0.58,1,14,7
+1148,base1-52,Machop,52,base1,Base,0.33,1,14,8
+1149,base1-53,Magnemite,53,base1,Base,0.5,1,14,9
+1151,base1-51,Koffing,51,base1,Base,0.42,1,15,1
+1152,base1-50,Gastly,50,base1,Base,0.56,1,15,2
+1153,base1-68,Vulpix,68,base1,Base,0.53,1,15,3
+1154,base1-60,Ponyta,60,base1,Base,0.43,1,15,4
+1155,base1-49,Drowzee,49,base1,Base,0.42,1,15,5
+1156,base1-47,Diglett,47,base1,Base,0.42,1,15,6
+1157,base1-69,Weedle,69,base1,Base,0.39,1,15,7
+1158,base1-45,Caterpie,45,base1,Base,0.82,1,15,8
+1159,base1-55,Nidoran ♂,55,base1,Base,0.68,1,15,9
+1161,base1-59,Poliwag,59,base1,Base,0.41,1,16,1
+1162,base1-38,Poliwhirl,38,base1,Base,1.29,1,16,2
+1163,base1-30,Ivysaur,30,base1,Base,2.19,1,16,3
+1164,base1-42,Wartortle,42,base1,Base,2.47,1,16,4
+1165,base1-24,Charmeleon,24,base1,Base,1.81,1,16,5
+1166,base1-32,Kadabra,32,base1,Base,1.29,1,16,6
+1167,base1-34,Machoke,34,base1,Base,0.65,1,16,7
+1168,base1-33,Kakuna,33,base1,Base,1.0,1,16,8
+1169,base1-54,Metapod,54,base1,Base,0.71,1,16,9
+1171,base1-18,Dragonair,18,base1,Base,13.13,1,17,1
+1172,base1-26,Dratini,26,base1,Base,1.66,1,17,2
+1173,base1-28,Growlithe,28,base1,Base,0.81,1,17,3
+1174,base1-23,Arcanine,23,base1,Base,3.0,1,17,4
+1175,base1-21,Electrode,21,base1,Base,6.86,1,17,5
+1176,base1-20,Electabuzz,20,base1,Base,7.43,1,17,6
+1177,base1-64,Starmie,64,base1,Base,0.45,1,17,7
+1178,base1-65,Staryu,65,base1,Base,0.36,1,17,8
+1179,base1-96,Double Colorless Energy,96,base1,Base,5.78,1,17,9
+1181,base1-88,Professor Oak,88,base1,Base,1.08,1,18,1
+1182,base1-91,Bill,91,base1,Base,0.33,1,18,2
+1183,base1-92,Energy Removal,92,base1,Base,0.37,1,18,3
+1184,base1-87,Pokédex,87,base1,Base,0.44,1,18,4
+1185,base1-95,Switch,95,base1,Base,0.3,1,18,5
+1186,base1-94,Potion,94,base1,Base,0.2,1,18,6
+1187,base1-90,Super Potion,90,base1,Base,0.29,1,18,7
+1188,base1-85,Pokémon Center,85,base1,Base,1.6,1,18,8
+1189,base1-81,Energy Retrieval,81,base1,Base,0.61,1,18,9
+1191,base1-98,Fire Energy,98,base1,Base,0.32,1,19,1
+1192,base1-100,Lightning Energy,100,base1,Base,0.3,1,19,2
+1193,base1-102,Water Energy,102,base1,Base,0.32,1,19,3
+1194,base1-99,Grass Energy,99,base1,Base,0.28,1,19,4
+1195,base1-101,Psychic Energy,101,base1,Base,0.35,1,19,5
+1196,base1-97,Fighting Energy,97,base1,Base,0.31,1,19,6
+1197,base1-96,Double Colorless Energy,96,base1,Base,5.78,1,19,7
+1198,base1-4,Charizard,4,base1,Base,458.29,1,19,8
+1199,base1-2,Blastoise,2,base1,Base,159.26,1,19,9
+1201,base1-15,Venusaur,15,base1,Base,119.17,1,20,1
+1202,base1-10,Mewtwo,10,base1,Base,38.91,1,20,2
+1203,base1-16,Zapdos,16,base1,Base,36.66,1,20,3
+1204,base1-6,Gyarados,6,base1,Base,34.98,1,20,4
+1205,base1-13,Poliwrath,13,base1,Base,20.44,1,20,5
+1206,base1-11,Nidoking,11,base1,Base,28.8,1,20,6
+1207,base1-7,Hitmonchan,7,base1,Base,18.55,1,20,7
+1208,base1-9,Magneton,9,base1,Base,20.24,1,20,8
+1209,base1-3,Chansey,3,base1,Base,28.48,1,20,9

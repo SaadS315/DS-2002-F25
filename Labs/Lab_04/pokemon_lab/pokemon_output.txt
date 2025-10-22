@@ -1,0 +1,23 @@
+Starting script in test mode
+Success
+# 2. Run the summary script (triggers test() function by default)
+Total Portfolio Value: $326.55
+Most Valuable Card: Charizard
+Card ID: base0-4
+Market Value: $250.75
+Test complete. 
+
+-- Adding New Card Set ---
+Enter TCG Card Set ID (e.g., base1, base4): base1
+Fetching card data for set 'base1'.. 
+
+Starting production pipeline
+Updating pipeline
+Success
+Running reporting step
+Total Portfolio Value: $5,646.74
+Most Valuable Card: Charizard
+Card ID: base1-4
+Market Value: $457.11
+Pipeline completed successfully
+# --- Testing Target ---
